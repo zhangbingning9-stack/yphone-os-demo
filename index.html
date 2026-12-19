@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="%BASE_URL%brand/mark-black.png" />
+    <script>
+      // GitHub Pages 404.html 会把原路径作为 ?redirect=... 送回来，这里在应用启动前恢复 URL。
+      (function () {
+        var params = new URLSearchParams(window.location.search);
+        var target = params.get('redirect');
+        if (target && target.charAt(0) === '/' && target.charAt(1) !== '/') {
+          params.delete('redirect');
+          var query = params.toString();
+          history.replaceState(null, '', target + (query ? (target.indexOf('?') >= 0 ? '&' : '?') + query : ''));
+        }
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#2A2C2B" />
+    <title>Y-PHONE OS · 永丰控股数字化管理系统</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

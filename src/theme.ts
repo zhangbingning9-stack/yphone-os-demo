@@ -1,0 +1,88 @@
+import type { ThemeConfig } from 'antd';
+
+export const BRAND = {
+  gold: '#EEAA01',
+  goldDeep: '#C98F00',
+  goldSoft: '#FBF0D5',
+  goldPale: '#FDF7E6',
+  ink: '#2A2C2B',
+  inkSoft: '#3A3D3B',
+  paper: '#F4F2EC',
+  surface: '#FFFFFF',
+  line: '#E6E2D7',
+  lineSoft: '#EFECE3',
+  text: '#2A2C2B',
+  textSecondary: '#6F6A5E',
+  textTertiary: '#9B9587',
+  red: '#C4121B',
+  redSoft: '#FAE8E8',
+  green: '#1C6B45',
+  greenSoft: '#E6F2EA',
+  blue: '#3D5A80',
+  blueSoft: '#EAF0F6',
+};
+
+export const FONT_SANS = '"PingFang SC", "HarmonyOS Sans SC", "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif';
+export const FONT_NUM = '"DIN Alternate", "Bahnschrift", "SF Pro Display", "Helvetica Neue", "Arial Narrow", "PingFang SC", sans-serif';
+export const FONT_SERIF = '"Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", "SimSun", serif';
+
+const theme: ThemeConfig = {
+  token: {
+    colorPrimary: BRAND.gold,
+    colorInfo: BRAND.gold,
+    colorLink: BRAND.goldDeep,
+    colorText: BRAND.text,
+    colorTextSecondary: BRAND.textSecondary,
+    colorTextTertiary: BRAND.textTertiary,
+    colorBorder: BRAND.line,
+    colorBorderSecondary: BRAND.lineSoft,
+    colorBgLayout: BRAND.paper,
+    colorBgContainer: BRAND.surface,
+    colorFillSecondary: 'rgba(42,44,43,0.04)',
+    colorFillTertiary: 'rgba(42,44,43,0.03)',
+    colorSuccess: BRAND.green,
+    colorWarning: BRAND.goldDeep,
+    colorError: BRAND.red,
+    borderRadius: 6,
+    borderRadiusLG: 10,
+    borderRadiusSM: 4,
+    controlHeight: 34,
+    controlHeightLG: 42,
+    fontSize: 13,
+    fontFamily: FONT_SANS,
+    boxShadow: '0 8px 24px rgba(42,44,43,0.08)',
+    boxShadowSecondary: '0 6px 20px rgba(42,44,43,0.10)',
+    wireframe: false,
+  },
+  components: {
+    Button: {
+      primaryColor: BRAND.ink,
+      colorPrimaryHover: '#F5B82A',
+      colorPrimaryActive: '#D89A00',
+      fontWeight: 600,
+      primaryShadow: 'none',
+      defaultShadow: 'none',
+      controlHeight: 34,
+      defaultBorderColor: BRAND.line,
+    },
+    Input: { activeShadow: '0 0 0 2px rgba(238,170,1,0.18)', activeBorderColor: BRAND.gold, controlHeight: 34 },
+    InputNumber: { activeShadow: '0 0 0 2px rgba(238,170,1,0.18)', activeBorderColor: BRAND.gold },
+    Select: { optionSelectedBg: BRAND.goldPale, optionSelectedColor: BRAND.ink, controlHeight: 34 },
+    Table: { headerBg: '#FAF8F3', headerColor: BRAND.textSecondary, headerSplitColor: 'transparent', rowHoverBg: '#FBF9F2', borderColor: BRAND.lineSoft, cellPaddingBlock: 12, cellPaddingInline: 14, headerBorderRadius: 0, fontSize: 13 },
+    Tabs: { inkBarColor: BRAND.gold, itemSelectedColor: BRAND.ink, itemHoverColor: BRAND.ink, itemColor: BRAND.textSecondary, titleFontSize: 14, horizontalItemPadding: '10px 4px', horizontalItemGutter: 26 },
+    Drawer: { paddingLG: 24, footerPaddingBlock: 14 },
+    Modal: { titleFontSize: 16, borderRadiusLG: 12 },
+    Segmented: { itemSelectedBg: BRAND.ink, itemSelectedColor: '#fff', trackBg: '#EFECE3', itemColor: BRAND.textSecondary, borderRadius: 6, trackPadding: 3 },
+    Tag: { defaultBg: '#F3F0E8', defaultColor: BRAND.textSecondary },
+    Tooltip: { colorBgSpotlight: BRAND.ink },
+    Card: { paddingLG: 20 },
+    Form: { labelColor: BRAND.textSecondary, labelFontSize: 12, verticalLabelPadding: '0 0 6px' },
+    Menu: { itemSelectedBg: 'rgba(238,170,1,0.14)', itemSelectedColor: '#F6C453', itemColor: 'rgba(255,255,255,0.62)', itemHoverColor: '#fff', itemHoverBg: 'rgba(255,255,255,0.06)', itemHeight: 38, itemMarginInline: 10, iconMarginInlineEnd: 10, fontSize: 13 },
+    Dropdown: { paddingBlock: 6 },
+    Popover: { borderRadiusLG: 12 },
+    Empty: { colorTextDescription: BRAND.textTertiary },
+    Pagination: { itemActiveBg: BRAND.ink, itemBg: 'transparent' },
+  },
+};
+
+export default theme;
